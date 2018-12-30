@@ -1,4 +1,4 @@
-***Please read the [Contributor Guide](https://github.com/alexlitel/congresstweets-automator/wiki/Contributor-Guide) before adding to this page. When adding to a section, replace the dummy data. ***
+**Please read the [Contributor Guide](https://github.com/alexlitel/congresstweets-automator/wiki/Contributor-Guide) before adding to this page. When adding to a section, replace the dummy data.**
 
 # Members
 ## Senate

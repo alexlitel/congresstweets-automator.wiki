@@ -19,7 +19,7 @@ To add an member/account combo to the list, use the Markdown template below and 
 In the above code `12131` is a placeholder for the Twitter id string, which allows for tracking accounts in the event that there is a screen name change. If possible, please include this because it's something the project requires for tracking accounts. You can find an account's id string by visiting the account's page on Twitter's regular desktop site (e.g. twitter.com/twitter) using your browser's dev console and entering `document.querySelector('.ProfileNav').getAttribute('data-user-id')` in your browser dev console. If you can't do this, that's fine, just omit the ID number. I can always extract it later.
 
 ## Don't have Github?
-If you still would like to contribute, send me an email or DM on Twitter (@alexlitel) with data in the format above or something analogous.
+If you still would like to contribute, send me an [send an email](mailto:alexlitelATgmailDOTcom) or DM on Twitter (@alexlitel) with data in the format above or something analogous.
 
 ## Credits
 If you are editing directly in the Wiki, please add your name, Github handle or however you'd like to be credited (+ a personal link if relevant) to the contributor section. Or if sending data via Twitter DM or email, let me know how you want to be credited (+ a personal link if relevant). Outside of Github Everyone who contributes will be credited in the README of the main repo when this data is folded into the main dataset.

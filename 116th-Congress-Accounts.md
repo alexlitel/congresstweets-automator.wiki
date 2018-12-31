@@ -5,12 +5,17 @@
 ### Foo Person (D-NY)
  * @fooaccount (12131, campaign)
 ## House
-### Alexandria Ocasio-Cortez (D-NY)
- * @AOC (138203134, campaign)
 ### Lucy McBath (D-GA)
  * @LucyWins2018 (947956236804337664, campaign)
-### Lucy McBath (D-GA)
  * @lucymcbath (332304361, personal)
+### Alexandria Ocasio-Cortez (D-NY)
+ * @AOC (138203134, campaign)
+### Ilhan Omar (D-MN)
+ * @IlhanMN (783792992, campaign)
+### Katie Porter (D-CA)
+ * @katieporteroc (617266600, campaign)
+### Abigail Spanberger (D-VA)
+ * @SpanbergerVA07 (882958562296819714, campaign)
 
 ***
 

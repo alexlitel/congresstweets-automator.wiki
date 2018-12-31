@@ -5,8 +5,12 @@
 ### Foo Person (D-NY)
  * @fooaccount (12131, campaign)
 ## House
-### Foo Person (D-NY)
- * @fooaccount (12131, campaign)
+### Alexandria Ocasio-Cortez (D-NY)
+ * @AOC (138203134, campaign)
+### Lucy McBath (D-GA)
+ * @LucyWins2018 (947956236804337664, campaign)
+### Lucy McBath (D-GA)
+ * @lucymcbath (332304361, personal)
 
 ***
 

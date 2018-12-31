@@ -2,8 +2,10 @@
 
 # Members
 ## Senate
-### Foo Person (D-NY)
- * @fooaccount (12131, campaign)
+###  Jacky Rosen (D-NV)
+ * @RosenforNevada (4749863113, campaign)
+###  Kyrsten Sinema (D-AZ)
+ * @kyrstensinema (20747881, campaign)
 ## House
 ### Lucy McBath (D-GA)
  * @LucyWins2018 (947956236804337664, campaign)

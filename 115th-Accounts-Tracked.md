@@ -924,6 +924,9 @@ Bill Huizenga
  * RepHuizenga office
  * billhuizenga campaign
 
+Brenda Jones
+ * VoteBrendaJones campaign
+
 Brenda Lawrence
  * RepLawrence office
  * BrendaLLawrence campaign
@@ -1254,6 +1257,11 @@ Joseph Crowley
  * repjoecrowley office
  * JoeCrowleyNY campaign
 
+Joseph Morelle
+ * JoeMorelle office
+ * VoteMorelle campaign
+ * RepJoeMorelle office
+
 José E. Serrano
  * RepJoseSerrano office
  * serranocongress campaign
@@ -1356,6 +1364,10 @@ Frank Lucas
  * RepFrankLucas office
  * FrankDLucas campaign
 
+Kevin Hern
+ * repkevinhern office
+ * krhern campaign
+
 Markwayne Mullin
  * RepMullin office
  * MarkwayneMullin campaign
@@ -1424,6 +1436,10 @@ Lou Barletta
  * RepLouBarletta office
  * louforsenate campaign
 
+Mary Scanlon
+ * marygayscanlon campaign
+ * RepMGS office
+
 Matt Cartwright
  * RepCartwright office
  * CartwrightPA campaign
@@ -1441,6 +1457,10 @@ Ryan Costello
 
 Scott Perry
  * RepScottPerry office
+
+Susan Wild
+ * wildforcongress campaign
+ * RepSusanWild office
 
 Tom Marino
  * RepTomMarino office

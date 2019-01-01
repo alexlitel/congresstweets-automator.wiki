@@ -18,6 +18,10 @@
  * @katieporteroc (617266600, campaign)
 ### Abigail Spanberger (D-VA)
  * @SpanbergerVA07 (882958562296819714, campaign)
+### Rashida Tlaib (D-MI)
+ * @RashidaTlaib (435331179, campaign)
+### Lauren Underwood (D-IL)
+ * @LUnderwood630 (872156132688711681, campaign)
 
 ***
 

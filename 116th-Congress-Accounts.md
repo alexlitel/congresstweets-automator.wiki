@@ -6,7 +6,12 @@
  * @RosenforNevada (4749863113, campaign)
 ###  Kyrsten Sinema (D-AZ)
  * @kyrstensinema (20747881, campaign)
+
 ## House
+### Sharice Davids (D-KS)
+ * @sharicedavids (950952511556538368, campaign)
+### Katie Hill (D-CA)
+ * @KatieHill4CA (839226269627621376, campaign)
 ### Lucy McBath (D-GA)
  * @LucyWins2018 (947956236804337664, campaign)
  * @lucymcbath (332304361, personal)
@@ -16,6 +21,8 @@
  * @IlhanMN (783792992, campaign)
 ### Katie Porter (D-CA)
  * @katieporteroc (617266600, campaign)
+### Elissa Slotkin (D-MI)
+ * @ElissaSlotkin (860547911268139008, campaign)
 ### Abigail Spanberger (D-VA)
  * @SpanbergerVA07 (882958562296819714, campaign)
 ### Rashida Tlaib (D-MI)

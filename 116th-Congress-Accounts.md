@@ -14,7 +14,7 @@
  * @KatieHill4CA (839226269627621376, campaign)
 ### Lucy McBath (D-GA)
  * @LucyWins2018 (947956236804337664, campaign)
- * @lucymcbath (332304361, personal)
+ * @lucymcbath (332304361, campaign)
 ### Alexandria Ocasio-Cortez (D-NY)
  * @AOC (138203134, campaign)
 ### Ilhan Omar (D-MN)

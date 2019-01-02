@@ -222,6 +222,7 @@ Debbie Lesko
 
 Kyrsten Sinema
  * RepSinema office
+ * KyrstenSinema campaign
 
 Martha McSally
  * RepMcSally office

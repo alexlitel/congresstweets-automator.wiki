@@ -10,8 +10,11 @@
 ## House
 ### Sharice Davids (D-KS)
  * @sharicedavids (950952511556538368, campaign)
+ * @repdavids (1080516116395499522, office)
+
 ### Katie Hill (D-CA)
  * @KatieHill4CA (839226269627621376, campaign)
+ * @RepKatieHill (1068273911224094721, office)
 ### Lucy McBath (D-GA)
  * @LucyWins2018 (947956236804337664, campaign)
  * @lucymcbath (332304361, campaign)

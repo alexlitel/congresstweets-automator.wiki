@@ -11,7 +11,8 @@
 ### Sharice Davids (D-KS)
  * @sharicedavids (950952511556538368, campaign)
  * @repdavids (1080516116395499522, office)
-
+### Antonio Delgado (D-NY)
+ * @DelgadoforNY19 (829061809135030272, campaign)
 ### Jahana Hayes (D-CT)
  * @JahanaHayesCT (991721030631780354, campaign)
 ### Katie Hill (D-CA)

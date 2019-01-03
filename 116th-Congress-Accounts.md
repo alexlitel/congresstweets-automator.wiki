@@ -12,6 +12,8 @@
  * @sharicedavids (950952511556538368, campaign)
  * @repdavids (1080516116395499522, office)
 
+### Jahana Hayes (D-CT)
+ * @JahanaHayesCT (991721030631780354, campaign)
 ### Katie Hill (D-CA)
  * @KatieHill4CA (839226269627621376, campaign)
  * @RepKatieHill (1068273911224094721, office)
@@ -24,6 +26,8 @@
  * @IlhanMN (783792992, campaign)
 ### Katie Porter (D-CA)
  * @katieporteroc (617266600, campaign)
+### Ayanna Pressley (D-MA)
+ * @AyannaPressley (31013444, campaign)
 ### Elissa Slotkin (D-MI)
  * @ElissaSlotkin (860547911268139008, campaign)
 ### Abigail Spanberger (D-VA)

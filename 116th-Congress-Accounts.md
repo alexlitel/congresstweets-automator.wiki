@@ -46,7 +46,8 @@
  * @RepDLesko (996094929733652481, office)
  * @DebbieLesko (34715823, campaign)
 ### Greg Stanton
- * @gregstantonaz (218292287, office)
+ * @RepGregStanton (1080885078425784320, office)
+ * @gregstantonaz (218292287, campaign)
 ### Josh Harder (D-CA)
  * @RepJoshHarder (1080851152151953410, office)
  * @joshua_harder (38665212, campaign)

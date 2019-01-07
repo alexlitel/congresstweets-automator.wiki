@@ -96,6 +96,8 @@
 ### Lucy McBath (D-GA)
  * @LucyWins2018 (947956236804337664, campaign)
  * @lucymcbath (332304361, campaign)
+### Ed Case (D-HI)
+ * @RepEdCase (1081350574589833221, office)
 ### Russ Fulcher (R-ID)
  * @RepRussFulcher (1078741899572240384, office)
  * @RussFulcher (172944579,2847603597 campaign)

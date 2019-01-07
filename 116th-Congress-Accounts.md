@@ -79,6 +79,7 @@
  * @RepJasonCrow (1080191866509901826, office)
  * @JasonCrowCO6 (851477335052140544, campaign)
 ### Jahana Hayes (D-CT)
+ * @RepJahanaHayes_ (1082086081238102018, office)
  * @JahanaHayesCT (991721030631780354, campaign)
 ### Michael Waltz (R-FL)
  * @michaelgwaltz (833673914, campaign)

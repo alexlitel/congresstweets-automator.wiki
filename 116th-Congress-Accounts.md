@@ -174,7 +174,7 @@
  * @RepHorsford (389840566, office)
  * @StevenHorsford (246478393, campaign)
 ### Chris Pappas (D-NH)
- * @RepPappasNH (1067748650485497862, office)
+ * @RepChrisPappas (1067748650485497862, office)
  * @ChrisPappasNH (574799823, campaign)
 ### Jeff Van Drew (D-NJ)
  * @VanDrewForNJ (935756923806343168, campaign)

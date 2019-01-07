@@ -316,6 +316,7 @@
  * @RepKimSchrier (1080462532815532032, office)
  * @DrKimSchrier (862393019173003264, campaign)
 ### Carol Miller (R-WV)
+ * @RepCarolMiller (1081318716573470720, office)
  * @CarolMillerWV (841994444, campaign)
 ### Bryan Steil (R-WI)
  * @RepBryanSteil (1075205691621720064, office)

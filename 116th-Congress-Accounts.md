@@ -225,6 +225,7 @@
  * @krhern (19168067, campaign)
 ### Kendra Horn (D-OK)
  * @HornForCongress (880850093548687360, campaign)
+ * @kendrashorn (575168289, campaign)
 ### Madeleine Dean (D-PA)
  * @RepDean (567508925, office)
  * @mad4pa (935717078966964228, campaign)

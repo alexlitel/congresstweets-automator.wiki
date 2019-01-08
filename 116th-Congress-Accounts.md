@@ -81,6 +81,7 @@
 ### Jahana Hayes (D-CT)
  * @RepJahanaHayes (1082086081238102018, office)
  * @JahanaHayesCT (991721030631780354, campaign)
+ * @JahanaHayes (4788702195, campaign)
 ### Michael Waltz (R-FL)
  * @michaelgwaltz (833673914, campaign)
 ### Ross Spano (R-FL)

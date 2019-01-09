@@ -189,6 +189,7 @@
  * @RepAndyKimNJ (1078771848882593793, office)
  * @AndyKimNJ (24215154, campaign)
 ### Tom Malinowski (D-NJ)
+ * @CongMalinowski (1082798400184205312, office)
  * @Malinowski (811239440916054016, campaign)
 ### Mikie Sherrill (D-NJ)
  * @RepSherrill (1080569698536878081, office)

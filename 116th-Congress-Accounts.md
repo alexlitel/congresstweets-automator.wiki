@@ -164,7 +164,7 @@
  * @RepDeanPhillips (1061310112013434882, office)
  * @deanbphillips (39894447, campaign)
 ### Ilhan Omar (D-MN)
- * @RepIlhanOmar (1082334352711790593, office)
+ * @Ilhan (1082334352711790593, office)
  * @IlhanMN (783792992, campaign)
 ### Pete Stauber (R-MN)
  * @RepPeteStauber (1075830599007510535, office)

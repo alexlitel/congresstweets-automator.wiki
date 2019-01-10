@@ -89,6 +89,7 @@
 ### Ross Spano (R-FL)
  * @RossSpano (605615715, campaign)
 ### Greg Steube (R-FL)
+ * @RepGregSteube (1083125649609506816, office)
  * @gregsteube (21924842, campaign)
 ### Debbie Mucarsel-Powell (D-FL)
  * @RepDMP (1080941062028447744, office)

@@ -286,6 +286,7 @@
  * @RepVanTaylor (1075040139351597056, office)
  * @VanTaylorTX (21826591, campaign)
 ### Lance Gooden (R-TX)
+ * @RepLanceGooden (412595957, office)
  * @Lancegooden (1029094268542099457, campaign)
 ### Ron Wright (R-TX)
  * @RenRonWright (1080854935535800320, office)

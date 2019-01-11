@@ -105,7 +105,7 @@
  * @RepEdCase (1081350574589833221, office)
 ### Russ Fulcher (R-ID)
  * @RepRussFulcher (1078741899572240384, office)
- * @RussFulcher (172944579,2847603597 campaign)
+ * @RussFulcher (172944579, campaign)
 ### Chuy Garcia (D-IL)
  * @RepChuyGarcia (1082427779583541248, office)
  * @ChuyForCongress (2847603597, campaign)

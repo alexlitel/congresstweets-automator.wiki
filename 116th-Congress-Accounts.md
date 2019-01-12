@@ -190,6 +190,7 @@
  * @ChrisPappasNH (574799823, campaign)
  * @TeamPappasNH (986677467455901696, campaign)
 ### Jeff Van Drew (D-NJ)
+ * @CongressmanJVD (1083469084648505344, office)
  * @VanDrewForNJ (935756923806343168, campaign)
 ### Andy Kim (D-NJ)
  * @RepAndyKimNJ (1078771848882593793, office)

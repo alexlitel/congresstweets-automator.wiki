@@ -158,7 +158,7 @@
  * @RepHaleyStevens (1076161611033968640, office)
  * @HaleyLive (391445643, campaign)
 ### Rashida Tlaib (D-MI)
- * @RepRashida (1079769536730140672, campaign)
+ * @RepRashida (1079769536730140672, office)
  * @RashidaTlaib (435331179, campaign)
 ### Jim Hagedorn (R-MN)
  * @JimHagedornMN (1729773254, campaign)

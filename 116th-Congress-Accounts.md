@@ -37,7 +37,7 @@
  * @VoteMarsha (63150856, campaign)
 ### Mitt Romney (R-UT)
  * @SenatorRomney (1078693601356509184, office)
- * @MittRomney (0055701, campaign)
+ * @MittRomney (50055701, campaign)
 
 ## House
 ### Ann Kirkpatrick (D-AZ)

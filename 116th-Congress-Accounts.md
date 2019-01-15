@@ -162,6 +162,7 @@
  * @RepRashida (1079769536730140672, office)
  * @RashidaTlaib (435331179, campaign)
 ### Jim Hagedorn (R-MN)
+ * @RepHagedorn (1083474782602125318, office)
  * @JimHagedornMN (1729773254, campaign)
 ### Angie Craig (D-MN)
  * @RepAngieCraig (1080222360643485698, office)

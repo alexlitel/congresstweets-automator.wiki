@@ -117,7 +117,7 @@
  * @JasonCrowCO6 (851477335052140544, campaign)
 ### Jahana Hayes (D-CT)
  * @RepJahanaHayes (1082086081238102018, office)
-###Lisa Blunt Rochester (D-DE)
+### Lisa Blunt Rochester (D-DE)
  * @LisaBRochester (4049197462, campaign)
 ### Al Lawson (D-FL) 
  * @AlLawsonJr (88291132, campaign)

@@ -434,8 +434,6 @@
 ### Bryan Steil (R-WI)
  * @RepBryanSteil (1075205691621720064, office)
  * @BryanSteilforWI (986423555025002497, campaign)
-### Mike Gallagher (R-WI)
- * @MikeforWI (1558285818, campaign)
 
 ***
 

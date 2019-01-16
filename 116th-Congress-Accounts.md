@@ -275,8 +275,6 @@
 ### Xochitl Torres Small (D-NM)
  * @RepTorresSmall (1080830346915209216, office)
  * @XochforCongress (427872569, campaign)
-### Ben Ray Luján (D-NM)
- * @@DCCCchair (2903882167, office)
 ### Kathleen Rice (D-NY)
  * @KathleenRice (82423741, campaign)
 ### Yvette Clarke (D-NY)
@@ -440,7 +438,6 @@
  * @MikeforWI (1558285818, campaign)
 
 ***
-
 
 # Caucuses
 ## Senate

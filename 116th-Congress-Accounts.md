@@ -134,6 +134,7 @@
  * @Bilirakis (95236960, campaign)
 ### Ross Spano (R-FL)
  * @RossSpano (605615715, campaign)
+ * @RepRossSpano (1090328229548826627, office)
 ### Greg Steube (R-FL)
  * @RepGregSteube (1083125649609506816, office)
  * @gregsteube (21924842, campaign)
